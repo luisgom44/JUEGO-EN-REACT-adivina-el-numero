@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /*  Fondo  */
+  background-image: url("https://m.media-amazon.com/images/I/51848OMGGeL.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  /* efecto vidrio */
+  backdrop-filter: blur(5px);
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.input {
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+  width: 200px;
+}
+
+.button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  background-color: #3672ae;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+.reset {
+  margin-top: 15px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #2a9643;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.reset:hover {
+  background-color: #17b33b;
+}
+
+.select {
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.timer {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.best-score {
+  font-weight: bold;
+  color: #6f42c1;
+}
+
+.mensaje {
+  font-weight: bold;
+}
